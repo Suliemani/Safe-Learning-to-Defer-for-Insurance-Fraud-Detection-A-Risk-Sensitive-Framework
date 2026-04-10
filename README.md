@@ -1,0 +1,2 @@
+# Safe-Learning-to-Defer-for-Insurance-Fraud-Detection-A-Risk-Sensitive-Framework
+Safe Learning to Defer for insurance fraud detection. This repo includes code, experiments, and paper assets for a CVaR-penalized Bayesian uncertainty framework that routes uncertain claims to human investigators, plus strong baselines, calibration analysis, causal diagnostics, and reproducible ICML-ready figures, tables, and reports.
